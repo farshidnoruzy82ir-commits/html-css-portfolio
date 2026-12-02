@@ -8,9 +8,8 @@ This project is a business website developed using HTML5 and CSS3. It demonstrat
 
 - HTML5
 - CSS3
-- Font Awesome
 
-## Features
+## 🌐 Features
 
 - Clean and modern user interface
 - Structured HTML layout
@@ -28,10 +27,9 @@ html-css-portfolio/
 ├── CSS/
 │   └── style.css
 ├── Images/
-└── Icons/
 ```
 
-## Live Demo
+##  🖥️ Live Demo
 
 Coming Soon.
 
