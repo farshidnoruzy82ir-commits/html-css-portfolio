@@ -26,7 +26,7 @@ html-css-portfolio/
 ├── README.md
 ├── CSS/
 │   └── style.css
-├── Images/
+├── images/
 ```
 
 ##  🌐 Live Demo
