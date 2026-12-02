@@ -22,11 +22,21 @@ This project is a business website developed using HTML5 and CSS3. It demonstrat
 
 ```text
 html-css-portfolio/
+│
 ├── index.html
 ├── README.md
+│
 ├── CSS/
 │   └── style.css
+│
 ├── images/
+│
+└── assets/
+    └── icons/
+        └── FontAwesome/
+            ├── css/
+            │   └── all.css
+            └── webfonts/
 ```
 
 ##  🌐 Live Demo
